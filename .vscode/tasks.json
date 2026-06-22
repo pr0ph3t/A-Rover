@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run A Rover (Windows)",
+			"type": "shell",
+			"command": "flutter run -d windows",
+			"isBackground": true,
+			"problemMatcher": [
+				"$dart-build"
+			],
+			"group": "build"
+		}
+	]
+}
